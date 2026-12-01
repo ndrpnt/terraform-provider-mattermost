@@ -1,12 +1,12 @@
 services:
   postgres:
-    image: postgres:18
+    image: postgres:19
     environment:
       POSTGRES_DB: mattermost
       POSTGRES_USER: mattermost
       POSTGRES_PASSWORD: mattermost
   mattermost:
-    image: mattermost/mattermost-team-edition:12.0.1
+    image: mattermost/mattermost-team-edition:12.1.0
     platform: linux/amd64
     environment:
       MM_SERVICESETTINGS_SITEURL: http://localhost:8065
